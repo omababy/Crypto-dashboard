@@ -1,3 +1,5 @@
+# Please do not modify this code directly with informing me. Create a fork for any testing so as not to affect the code integrity.
+
 # CGD Protocol Investment Dashboard
 
 A Next.js app. All calls to CoinGecko and DeFiLlama now happen **server-side**,
